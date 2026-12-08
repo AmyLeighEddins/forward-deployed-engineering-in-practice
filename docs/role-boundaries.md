@@ -7,8 +7,8 @@
 | Discovery | FDE and Delivery Lead | Sponsor | Approval Pending |
 | Source access | FDE and Client Security | Security Team Lead | Approval Pending |
 | Deployment | FDE, Client Technical Team, and Delivery Lead | Client Technical Team Lead | Approval Pending |
-| Incidents | FDE and Operations Team | Operations Lead | Approval Pending |
-| Acceptance | FDE, SME, and Pilot Users | Operations Lead | Approval Pending |
+| Incidents | FDE and Operations Team | Platform Lead | Approval Pending |
+| Acceptance | FDE, SME, and Pilot Users | Sponsor, Ops source owner, Security/Legal, Platform duty role, Product owner | Approval Pending |
 
 ## Duties that remain with the client
 

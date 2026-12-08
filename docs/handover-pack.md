@@ -41,6 +41,13 @@ Model, prompts, index, cache (cleared), and eval manifest set back all together 
 - [Demo script](demo-script.md)
 - [Limitations statement](limitations-statement.md)
 
+## Role names
+Earlier documents use different names for the same roles:
+- **Ops source owner:** also "Ops lead", "Ops owner" (Tom Reyes)
+- **Legal lead:** Lena Vogel
+- **Customer security:** also "Security lead", "Security owner", "Client Security"
+- **Platform duty role:** also "Platform lead", "Platform owner", "Client Technical Team"
+
 ## Responsibilities and coverage
 All pending approval
 
@@ -139,37 +146,37 @@ All pending approval
 ## Acceptance
 
 ### Business workflow accepted
-- **Accountable role:**
-- **Evidence required:**
-- **Status:**
-- **Next action:**
+- **Accountable role:** Sponsor
+- **Evidence required:** Signed scope and success review
+- **Status:** Approval pending
+- **Next action:** Sponsor reviews the scope and success plan
 
 ### Source authority accepted
-- **Accountable role:**
-- **Evidence required:**
-- **Status:**
-- **Next action:**
+- **Accountable role:** Ops source owner
+- **Evidence required:** Approved version list and review cadence
+- **Status:** Approval pending
+- **Next action:** Write up plan with sources and owners
 
 ### Security boundary reviewed
-- **Accountable role:**
-- **Evidence required:**
-- **Status:**
-- **Next action:**
+- **Accountable role:** Security/Legal
+- **Evidence required:** Negative tests and revocation process reviewed
+- **Status:** Approval pending
+- **Next action:** Security and legal review the negative tests and revocation process
 
-### Operations ownership acknowledged
+### Operations ownership acknowledged (runbook walkthrough)
 - **Accountable role:** Platform duty role
 - **Evidence required:** Runbook rehearsal
 - **Status:** Approval pending
 - **Next action:** Schedule rehearsal
 
-### Recovery rehearsed
-- **Accountable role:**
-- **Evidence required:**
-- **Status:**
-- **Next action:**
+### Recovery rehearsed (Rollback rehearsal)
+- **Accountable role:** Platform duty role
+- **Evidence required:** Rollback rehearsed with result recorded
+- **Status:** Approval pending
+- **Next action:** Schedule a rollback rehearsal with the platform team
 
 ### Known limitations understood
-- **Accountable role:**
-- **Evidence required:**
-- **Status:**
-- **Next action:**
+- **Accountable role:** Product owner
+- **Evidence required:** Limitations statement reviewed
+- **Status:** Approval pending
+- **Next action:** Discuss limitations statement
